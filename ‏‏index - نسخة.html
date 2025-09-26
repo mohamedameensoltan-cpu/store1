@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin:0 auto;
+            width: 200px;
+        }
+        form{
+            text-align: center;
+            padding: 1rem;
+            border-radius: 10px;
+            background:pink;
+            color:black;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <form action="" method="post">
+        <h2>إنشاء حساب</h2>
+        <label for=""></label>
+        <label for="">ادخل الاسم</label>
+        <br>
+        <input type="text"="ادخل الاسم" required>
+        <br>
+        <label for="">العمر</label>
+        <br>
+        <input type="number" max="50" min="20">
+        <br>
+        <label for="">الايميل</label>
+        <br>
+        <input type="email">
+        <br>
+            <label for="">كلمة السر</label>
+            <br>
+            <input type="password" name="" id="" maxlength="8">
+            <br>
+            <label for="">الجنس</label>
+            <br>
+            <label for="">ذكر</label>
+            <input type="radio" name="gender" id="" checked>
+            <br>
+            <label for="">انثى</label>
+            <input type="radio" name="gender" id="">
+            <br>
+            <label for="">تاريخ الميلاد</label>
+            <br>
+            <input type="datetime-local" name="" max="31-5-2006" id="">
+            <br>
+            <label for="">الجنسية</label>
+            <br>
+            <select name="" id="">
+                <option value="">يمني</option>
+                <option value="">يمني</option>
+                <option value="">يمني</option>
+                <option value="">يمني</option>
+                <option value="">يمني</option>
+                <option value="">يمني</option>
+            </select>
+            <br>
+            <label for="">اختار لونك المفضل</label>
+            <br>
+            <input type="color" name="" id="">
+            <br>
+            <label for="">الصورة الشخصية</label>
+            <br>
+            <input type="file">
+            <br>
+            <label for="">ضع تعليقك هنا</label>
+            <br>
+            <textarea name="" rows="10" cols="30" id="">اكتب مالا يقل خمسين حرف</textarea>
+            <br>
+            <input type="submit" value="ارسل البيانات">
+ 
+        </form>
+    </div>
+ 
+  <button onclick="changeBg()">🌈 غيّر الخلفية</button>
+
+  <script>
+    function changeBg() {
+      let colors = ["#f0f8ff", "#ffe4e1","pink", "#e6ffe6", "#fffacd", "#dcdcdc ","#ffff","#0000","red"];
+      document.body.style.background = colors[Math.floor(Math.random() * colors.length)];
+    }
+  </script>    
+</body>
+</html>
